@@ -11,13 +11,13 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "MolocoSDK",
-      url: "https://moloco-ios-build.s3.amazonaws.com/moloco-sdk/MolocoSDK-4.13.0.zip",
-      checksum: "0dfd0ac2db592413f08ad22d2ad538c244617c9dc17995cd80f4a4fad54f0a2f"
+      url: "https://moloco-ios-build.s3.amazonaws.com/moloco-sdk/MolocoSDK-4.13.1.zip",
+      checksum: "e16e3cb1455e98b0822221d0816aed760311f56573894a0b1f5f72ed5695d9b7"
     ),
     .binaryTarget(
       name: "MolocoCustomAdapter",
-      url: "https://moloco-ios-build.s3.amazonaws.com/moloco-sdk/MolocoCustomAdapter-4.13.0.0.zip",
-      checksum: "4c1b3ae18eb403df1491b01c7068df700b5ae8080213be15cc3a45f226a9fd1f"
+      url: "https://moloco-ios-build.s3.amazonaws.com/moloco-sdk/MolocoCustomAdapter-4.13.1.0.zip",
+      checksum: "73f5632946cee754c36d4beaa92d40bbde4ab7b84985b3da119a869926de04c2"
     ),
     // A binary target cannot declare dependencies, so this target links the
     // custom adapter together with the MolocoSDK binary it is built against.
