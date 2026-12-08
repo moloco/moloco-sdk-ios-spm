@@ -11,7 +11,7 @@ let package = Package(
     .binaryTarget(
       name: "MolocoSDK",
       url: "https://moloco-ios-build.s3.amazonaws.com/moloco-sdk/MolocoSDK-4.5.0.zip",
-      checksum: "d9fbdc7102461bdc810fe2ac8f3e6aa07780ea1b4aebdc852e9aec16ca607528"
+      checksum: "51ad93541830f11ee461fec3cf8e1b70a1fb36be6d305fbd8f8c2199eb86e958"
     )
   ]
 )
